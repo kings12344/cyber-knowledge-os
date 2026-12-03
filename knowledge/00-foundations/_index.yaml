@@ -1,0 +1,15 @@
+id: "00-foundations"
+name: "Foundations"
+entrypoint: README.md
+areas:
+  - name: "Security principles"
+    path: "01-security-principles/README.md"
+  - name: "Threat modeling"
+    path: "02-threat-modeling/README.md"
+  - name: "Security architecture"
+    path: "03-security-architecture/README.md"
+  - name: "Risk concepts"
+    path: "04-risk-concepts/README.md"
+  - name: "Security engineering"
+    path: "05-security-engineering/README.md"
+retrieval: "Load only the relevant specialist folder."
