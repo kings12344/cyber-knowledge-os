@@ -1,0 +1,53 @@
+schema_version: "1.0"
+registry: "MONEY PRINT persistent skill registry"
+resolution_order: [skill_id, alias, trigger, semantic_fallback]
+skills:
+  - id: "skill.knowledge.navigate"
+    name: "Knowledge Base Navigator"
+    version: "1.0.0"
+    path: "MANUAL/AI-OPERATING-MANUAL.md"
+    manifest: "AI-NAVIGATION.md"
+    aliases: ["knowledge navigation", "kb navigator", "find knowledge"]
+    triggers: ["locate knowledge", "route query", "find topic", "retrieve reference"]
+    dependencies: ["skill.knowledge.retrieve"]
+    status: "active"
+    trust: "internal-policy"
+    load_policy: "manifest-first"
+  - id: "skill.knowledge.retrieve"
+    name: "RAG Knowledge Retrieval"
+    version: "1.0.0"
+    path: "RAG-ARCHITECTURE.md"
+    manifest: "FAST-LOOKUP.md"
+    aliases: ["rag", "retrieve context", "knowledge search"]
+    triggers: ["search knowledge", "retrieve context", "find source", "semantic search"]
+    dependencies: []
+    status: "active"
+    trust: "internal-design"
+    load_policy: "manifest-first"
+  - id: "skill.knowledge.source-audit"
+    name: "Source Provenance Audit"
+    version: "1.0.0"
+    path: "POLICIES/SOURCE-PROVENANCE.md"
+    manifest: "POLICIES/README.md"
+    aliases: ["source validation", "provenance check", "source audit"]
+    triggers: ["verify source", "check provenance", "audit references"]
+    dependencies: []
+    status: "active"
+    trust: "internal-policy"
+    load_policy: "manifest-first"
+  - id: "skill.security.scope-gate"
+    name: "Authorisation and Scope Gate"
+    version: "1.0.0"
+    path: "POLICIES/SAFETY.md"
+    manifest: "POLICIES/README.md"
+    aliases: ["scope check", "authorisation check", "rules of engagement"]
+    triggers: ["assess target", "scan target", "test application", "security assessment"]
+    dependencies: []
+    status: "active"
+    trust: "mandatory-policy"
+    load_policy: "always-before-testing"
+libraries: []
+tools: []
+models: []
+datasets: []
+collections: []
