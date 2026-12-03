@@ -1,0 +1,86 @@
+schema_version: "1.0"
+library: "MONEY PRINT Cybersecurity Knowledge Base"
+entrypoint: "KNOWLEDGE-MAP.md"
+retrieval_contract: "AI-NAVIGATION.md"
+principles: [canonical_location, progressive_disclosure, provenance, model_independent, least_context, human_review]
+domains:
+  - id: "00-foundations"
+    name: "Foundations"
+    path: "knowledge/00-foundations"
+    areas: ["Security principles", "Threat modeling", "Security architecture", "Risk concepts", "Security engineering"]
+  - id: "01-governance-risk-compliance"
+    name: "Governance Risk and Compliance"
+    path: "knowledge/01-governance-risk-compliance"
+    areas: ["Security governance", "Risk management", "Policies and controls", "Audit and assurance", "Privacy and regulation"]
+  - id: "02-threat-intelligence"
+    name: "Threat Intelligence"
+    path: "knowledge/02-threat-intelligence"
+    areas: ["Threat intelligence lifecycle", "OSINT", "MITRE ATT&CK", "Indicators of compromise", "Threat hunting"]
+  - id: "03-security-operations"
+    name: "Security Operations"
+    path: "knowledge/03-security-operations"
+    areas: ["SOC operations", "SIEM and logging", "Detection engineering", "SOAR automation", "Continuous monitoring"]
+  - id: "04-incident-response"
+    name: "Incident Response"
+    path: "knowledge/04-incident-response"
+    areas: ["Preparation", "Detection and analysis", "Containment and eradication", "Recovery", "Lessons learned"]
+  - id: "05-vulnerability-management"
+    name: "Vulnerability Management"
+    path: "knowledge/05-vulnerability-management"
+    areas: ["Asset inventory", "CVE CWE and CAPEC", "Vulnerability prioritisation", "Patch management", "Disclosure and retesting"]
+  - id: "06-application-security"
+    name: "Application Security"
+    path: "knowledge/06-application-security"
+    areas: ["Secure SDLC", "Web application security", "Authentication and sessions", "Authorisation and business logic", "Application security testing"]
+  - id: "07-api-security"
+    name: "API Security"
+    path: "knowledge/07-api-security"
+    areas: ["REST and HTTP APIs", "GraphQL and gRPC", "API identity and access", "API abuse and rate limits", "API testing and inventory"]
+  - id: "08-network-security"
+    name: "Network Security"
+    path: "knowledge/08-network-security"
+    areas: ["Network architecture", "Firewalls and segmentation", "DNS TLS and PKI", "Wireless and remote access", "Network monitoring"]
+  - id: "09-cloud-security"
+    name: "Cloud Security"
+    path: "knowledge/09-cloud-security"
+    areas: ["AWS security", "Azure security", "Google Cloud security", "Cloud identity and network", "Cloud posture and monitoring"]
+  - id: "10-container-platform-security"
+    name: "Container and Platform Security"
+    path: "knowledge/10-container-platform-security"
+    areas: ["Docker and image security", "Kubernetes security", "Cluster hardening", "Runtime protection", "Service mesh and platform security"]
+  - id: "11-endpoint-os-security"
+    name: "Endpoint and Operating System Security"
+    path: "knowledge/11-endpoint-os-security"
+    areas: ["Windows security", "Linux security", "macOS security", "Endpoint detection and response", "Hardening and patching"]
+  - id: "12-mobile-iot-ot"
+    name: "Mobile IoT and Operational Technology"
+    path: "knowledge/12-mobile-iot-ot"
+    areas: ["Android security", "iOS security", "IoT and embedded systems", "Firmware and hardware security", "ICS and OT security"]
+  - id: "13-identity-cryptography"
+    name: "Identity and Cryptography"
+    path: "knowledge/13-identity-cryptography"
+    areas: ["Identity lifecycle", "Authentication and MFA", "Authorisation and PAM", "Federation and workload identity", "Cryptography and key management"]
+  - id: "14-data-privacy"
+    name: "Data Security and Privacy"
+    path: "knowledge/14-data-privacy"
+    areas: ["Data classification", "Database and storage security", "Encryption and secrets", "Data loss prevention", "Privacy engineering"]
+  - id: "15-software-supply-chain"
+    name: "Software Supply Chain and DevSecOps"
+    path: "knowledge/15-software-supply-chain"
+    areas: ["Secure coding", "SAST DAST and fuzzing", "Dependency and SBOM security", "CI CD and build security", "IaC and artifact provenance"]
+  - id: "16-malware-forensics"
+    name: "Malware Analysis and Digital Forensics"
+    path: "knowledge/16-malware-forensics"
+    areas: ["Malware analysis", "Reverse engineering", "Disk and memory forensics", "Network and mobile forensics", "Evidence and chain of custody"]
+  - id: "17-security-assessment"
+    name: "Security Assessment and Adversary Simulation"
+    path: "knowledge/17-security-assessment"
+    areas: ["Authorisation and rules of engagement", "Web and API assessment", "Infrastructure and cloud assessment", "Red purple team and emulation", "Bug bounty and disclosure"]
+  - id: "18-ai-security"
+    name: "AI ML LLM and Agent Security"
+    path: "knowledge/18-ai-security"
+    areas: ["AI and ML threat models", "LLM application security", "Prompt injection and RAG security", "Agent identity and tool permissions", "AI red teaming and governance"]
+  - id: "19-resilience-sector-standards"
+    name: "Resilience Industry and Standards"
+    path: "knowledge/19-resilience-sector-standards"
+    areas: ["Business continuity and disaster recovery", "Financial and fintech security", "Healthcare education and government", "Telecom energy and OT sectors", "Standards and frameworks"]
