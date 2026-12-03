@@ -1,0 +1,9 @@
+schema_version: "1.0"
+category: "concepts"
+micro_topic: "core"
+status: "scaffold"
+purpose: "Definitions, principles, models and taxonomies."
+items: []
+related_paths: []
+source_ids: []
+coverage_note: "Scaffold only. Add validated, source-backed items; this index is not populated knowledge."
