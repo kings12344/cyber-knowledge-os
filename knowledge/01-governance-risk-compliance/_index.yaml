@@ -1,0 +1,15 @@
+id: "01-governance-risk-compliance"
+name: "Governance Risk and Compliance"
+entrypoint: README.md
+areas:
+  - name: "Security governance"
+    path: "01-security-governance/README.md"
+  - name: "Risk management"
+    path: "02-risk-management/README.md"
+  - name: "Policies and controls"
+    path: "03-policies-and-controls/README.md"
+  - name: "Audit and assurance"
+    path: "04-audit-and-assurance/README.md"
+  - name: "Privacy and regulation"
+    path: "05-privacy-and-regulation/README.md"
+retrieval: "Load only the relevant specialist folder."
